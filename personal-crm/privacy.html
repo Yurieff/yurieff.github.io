@@ -10,19 +10,19 @@
 <main>
   <nav><a href="/personal-crm/">← Personal CRM</a></nav>
   <h1>Privacy policy</h1>
-  <p class="muted">Last updated: 10 December 2026</p>
+  <p class="muted">Last updated: 11 December 2026</p>
 
   <h2>Who uses Personal CRM</h2>
   <p>Personal CRM is a personal tool. It runs on a private server rented by its developer, is controlled only through his own Telegram account, and connects only to his own Google accounts. It has no other users.</p>
 
   <h2>What Google data Personal CRM accesses</h2>
-  <p>Only Google Calendar, with the read-only scope <code>calendar.events.readonly</code>. The app reads the title, start and end time and location of the developer's own events. It also checks whether he declined an event, so that declined events are skipped. It cannot create, change or delete events, and it does not access Gmail, Contacts, Drive or any other Google data.</p>
+  <p>Only Google Calendar, with the read-only scope <code>calendar.events.readonly</code>. The app reads the title, start and end time and location of the developer's own events, and the names and email addresses of the other people invited to them. It also checks whether he declined an event, so that declined events are skipped. It cannot create, change or delete events, and it does not access Gmail, Contacts, Drive or any other Google data.</p>
 
   <h2>How the data is used</h2>
-  <p>Events are used only to suggest where the developer met a person and to let him search his contacts by event. When he runs a smart search, the title of the event where a contact was met may be sent, together with that contact's record, to the Anthropic Claude API for processing. Nothing is used for advertising, sold, or shared with anyone else.</p>
+  <p>Events are used only to suggest where the developer met a person and to let him search his contacts by event. The guest list of a meeting that overlaps a call he recorded is used to fill in the email addresses of the people from that call; he reviews each card before it is saved. When he runs a smart search, the title of the event where a contact was met may be sent, together with that contact's record, to the Anthropic Claude API for processing. Nothing is used for advertising, sold, or shared with anyone else.</p>
 
   <h2>Storage</h2>
-  <p>OAuth refresh tokens are stored only on the developer's server, in a configuration file readable only by the administrator and the app. Events of the days the app looks up are saved in its database on the same server and in that server's daily backups, so the developer can later find people by event. Nothing is stored anywhere else. Access can be revoked at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+  <p>OAuth refresh tokens are stored only on the developer's server, in a configuration file readable only by the administrator and the app. Events of the days the app looks up are saved in its database on the same server and in that server's daily backups, so the developer can later find people by event. Guest lists are kept only in the app's memory; an invitee's address is stored only when it becomes part of a contact card the developer saves. Nothing is stored anywhere else. Access can be revoked at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
 
   <h2>Google API Services User Data Policy</h2>
   <p>Personal CRM's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
